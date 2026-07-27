@@ -1,0 +1,250 @@
+.monaco-workbench{--mood-sticker-hit-width:300px;--mood-sticker-hit-height:62px;--mood-sticker-hit-right:12px;--mood-sticker-hit-bottom:18px}
+.monaco-workbench:before{transition:opacity 180ms ease!important}
+.monaco-workbench.mood-sticker-peek:before{opacity:.05!important}
+
+/*
+ * Mood IDE Lab — Breakcore workbench experiment
+ *
+ * UNSUPPORTED: this file targets private VS Code DOM selectors. It must
+ * be loaded by a third-party CSS injector and can break after any product
+ * update. The official extension never installs this file automatically.
+ */
+
+:root {
+  --mood-pink: #ff71ce;
+  --mood-cyan: #01cdfe;
+  --mood-lime: #b8f739;
+  --mood-violet: #b967ff;
+  --mood-radius: 8px;
+  --mood-fast: 120ms;
+}
+
+/* Wallpaper: broad workbench treatment is impossible through theme JSON. */
+.monaco-workbench {
+  --vscode-editor-background: #171126d9 !important;
+  --vscode-sideBar-background: #171126dc !important;
+  --vscode-panel-background: #10152add !important;
+  background-image:
+    radial-gradient(circle at 82% 10%, #ff71ce33, transparent 31%),
+    radial-gradient(circle at 12% 90%, #01cdfe20, transparent 26%),
+    linear-gradient(#171126e8, #10152ae8),
+    linear-gradient(90deg, #01cdfe0b 1px, transparent 1px),
+    linear-gradient(#ff71ce0b 1px, transparent 1px) !important;
+  background-position: center !important;
+  background-size: auto, auto, auto, 48px 48px, 48px 48px !important;
+}
+
+/* Deliberately visible identity marker: proves the unsupported layer is live. */
+.monaco-workbench::before {
+  content: "MOOD // BREAKCORE  SIGNAL 02";
+  position: fixed;
+  right: 28px;
+  bottom: 30px;
+  z-index: 10000;
+  pointer-events: none;
+  padding: 8px 12px;
+  border: 1px solid var(--mood-pink);
+  border-left: 5px solid var(--mood-cyan);
+  border-radius: 4px;
+  color: #f8edff;
+  background: #171126e8;
+  font: 700 10px/1.2 var(--vscode-editor-font-family, monospace);
+  letter-spacing: .18em;
+  box-shadow: 4px 4px 0 #01cdfe44, -2px -2px 0 #ff71ce33;
+  text-shadow: 1px 0 var(--mood-cyan), -1px 0 var(--mood-pink);
+}
+
+.monaco-workbench::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.5;
+  background-image: repeating-linear-gradient(0deg, #ffffff05 0 1px, transparent 1px 4px);
+  mix-blend-mode: soft-light;
+}
+
+/* Semi-transparent major surfaces reveal the wallpaper without sacrificing text contrast. */
+.monaco-workbench .part.editor > .content,
+.monaco-workbench .part.sidebar,
+.monaco-workbench .part.auxiliarybar,
+.monaco-workbench .part.panel {
+  background-color: #171126e8 !important;
+  backdrop-filter: blur(10px) saturate(1.08);
+}
+
+/* Monaco paints several opaque nested layers; all must participate. */
+.monaco-workbench .part.editor,
+.monaco-workbench .part.editor > .content,
+.monaco-workbench .editor-group-container,
+.monaco-workbench .editor-group-container > .editor-container,
+.monaco-workbench .monaco-editor,
+.monaco-workbench .monaco-editor-background,
+.monaco-workbench .monaco-editor .margin,
+.monaco-workbench .monaco-editor .overflow-guard {
+  background-color: #171126d9 !important;
+  background-image: none !important;
+}
+
+.monaco-workbench .part.titlebar {
+  background: linear-gradient(90deg, #171126 0%, #381c4d 50%, #112d48 100%) !important;
+  border-bottom: 1px solid #ff71ce77 !important;
+  box-shadow: 0 2px 16px #01cdfe18 !important;
+}
+
+.monaco-workbench .part.activitybar {
+  background-image: linear-gradient(180deg, #ff71ce14, transparent 28%, #01cdfe12) !important;
+  border-right: 1px solid #01cdfe55 !important;
+}
+
+.monaco-workbench .part.statusbar {
+  background: linear-gradient(90deg, #2b1e46, #281837 55%, #103047) !important;
+  border-top: 1px solid #01cdfe55 !important;
+}
+
+.monaco-workbench .pane-header::after {
+  content: "///";
+  margin-left: auto;
+  padding-right: 9px;
+  color: var(--mood-cyan);
+  text-shadow: 4px 0 var(--mood-pink);
+  letter-spacing: -.2em;
+}
+
+.monaco-workbench .activitybar .action-item:nth-child(odd) .action-label:hover {
+  transform: translateX(1px);
+  filter: drop-shadow(-2px 0 var(--mood-pink)) drop-shadow(2px 0 var(--mood-cyan));
+}
+
+.monaco-workbench .quick-input-widget::before {
+  content: "SIGNAL SEARCH  //  LIVE";
+  display: block;
+  padding: 5px 9px;
+  color: var(--mood-lime);
+  background: linear-gradient(90deg, #ff71ce22, #01cdfe18);
+  border-bottom: 1px solid #01cdfe44;
+  font: 700 9px/1.2 var(--vscode-editor-font-family, monospace);
+  letter-spacing: .16em;
+}
+
+/* Physical hierarchy and restrained bright edges. */
+.monaco-workbench .part.sidebar,
+.monaco-workbench .part.auxiliarybar,
+.monaco-workbench .part.panel,
+.monaco-workbench .editor-group-container {
+  box-shadow: inset 0 0 0 1px #b967ff18;
+}
+
+.monaco-workbench .pane-header,
+.monaco-workbench .composite.title {
+  border-radius: var(--mood-radius);
+  margin: 3px 5px;
+}
+
+.monaco-workbench .tabs-container > .tab {
+  margin: 4px 2px 0;
+  border-radius: 8px 8px 0 0;
+  transition: background-color var(--mood-fast) ease, transform var(--mood-fast) ease;
+}
+
+.monaco-workbench .tabs-container > .tab:hover {
+  transform: translateY(-1px);
+}
+
+.monaco-workbench .tabs-container > .tab.active {
+  background: linear-gradient(180deg, #43245a, #211735) !important;
+  box-shadow: inset 0 2px var(--mood-pink), 2px 0 #01cdfe55, -2px 0 #ff71ce55 !important;
+}
+
+.monaco-workbench .tabs-container > .tab.active::after {
+  content: "";
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--mood-cyan), var(--mood-pink), transparent);
+}
+
+/* Buttons and inputs become a coherent component system. */
+.monaco-workbench .monaco-button,
+.monaco-workbench .monaco-text-button,
+.monaco-workbench .quick-input-widget,
+.monaco-workbench .monaco-dialog-box,
+.monaco-workbench .notifications-toasts .notification-toast,
+.monaco-workbench .context-view.monaco-menu-container {
+  border-radius: var(--mood-radius) !important;
+}
+
+.monaco-workbench .monaco-button:not(.secondary) {
+  box-shadow: 3px 3px 0 #01cdfe55;
+  transition: transform var(--mood-fast) ease, box-shadow var(--mood-fast) ease;
+}
+
+.monaco-workbench .monaco-button:not(.secondary):active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #01cdfe55;
+}
+
+.monaco-workbench input,
+.monaco-workbench .monaco-inputbox,
+.monaco-workbench .quick-input-widget {
+  box-shadow: 0 0 0 1px #b967ff33, 0 12px 40px #09061155;
+}
+
+/* A tiny chromatic cue, limited to active chrome instead of all text. */
+.monaco-workbench .activitybar .action-item.checked .codicon,
+.monaco-workbench .panel-switcher-container .action-item.checked {
+  filter: drop-shadow(1px 0 #01cdfe88) drop-shadow(-1px 0 #ff71ce88);
+}
+
+/* Scrollbar geometry is not exposed by theme tokens. */
+.monaco-workbench .monaco-scrollable-element > .scrollbar > .slider {
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box !important;
+}
+
+/* Optional empty-editor sticker, intentionally abstract—not a mascot. */
+.monaco-workbench .empty.has-watermark > .letterpress::after {
+  content: "✦  SIGNAL / SWEETNESS  ✦";
+  display: block;
+  margin-top: 24px;
+  color: var(--mood-pink);
+  font-size: 11px;
+  letter-spacing: .22em;
+  text-shadow: 1px 0 var(--mood-cyan);
+  opacity: .7;
+}
+
+/* Microanimation stays short, low-distance, and disabled for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .monaco-workbench .quick-input-widget,
+  .monaco-workbench .notifications-toasts .notification-toast,
+  .monaco-workbench .context-view.monaco-menu-container {
+    animation: mood-arrive 140ms cubic-bezier(.2,.8,.2,1);
+  }
+
+  .monaco-workbench::before {
+    animation: mood-signal 3.6s steps(1, end) infinite;
+  }
+
+  @keyframes mood-arrive {
+    from { opacity: 0; transform: translateY(-4px) scale(.99); }
+    to { opacity: 1; transform: none; }
+  }
+
+  @keyframes mood-signal {
+    0%, 94%, 100% { transform: translate(0); filter: none; }
+    95% { transform: translate(2px, -1px); filter: hue-rotate(35deg); }
+    97% { transform: translate(-1px, 1px); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .monaco-workbench *, .monaco-workbench *::before, .monaco-workbench *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

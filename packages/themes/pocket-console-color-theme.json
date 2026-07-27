@@ -1,0 +1,16 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Mood: Pocket Console",
+  "type": "dark",
+  "include": "./breakcore-afterglow-color-theme.json",
+  "colors": {
+    "editor.background": "#20242B", "editor.foreground": "#E8EFE5", "sideBar.background": "#292E36", "activityBar.background": "#14171C",
+    "activityBar.foreground": "#9CE7D4", "activityBar.inactiveForeground": "#69727C", "titleBar.activeBackground": "#15181D", "statusBar.background": "#343A43",
+    "panel.background": "#20242B", "tab.activeBackground": "#303640", "tab.inactiveBackground": "#1A1E24", "tab.activeBorderTop": "#9CE7D4",
+    "button.background": "#6C73C9", "button.foreground": "#FFFFFF", "input.background": "#13171C", "input.border": "#59616C",
+    "list.activeSelectionBackground": "#464D58", "list.hoverBackground": "#343A43", "editorCursor.foreground": "#F3D76B", "editor.selectionBackground": "#6C73C955",
+    "focusBorder": "#9CE7D4", "badge.background": "#F08E9D", "badge.foreground": "#252831", "terminal.background": "#111419",
+    "editorWidget.background": "#292E36F2", "notifications.background": "#292E36F2"
+  },
+  "semanticTokenColors": { "keyword": "#F08E9D", "function": "#8CCBFF", "string": "#9CE7B0", "number": "#F3D76B", "type": "#B7A4EF" }
+}

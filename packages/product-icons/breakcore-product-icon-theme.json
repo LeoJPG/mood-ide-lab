@@ -1,0 +1,30 @@
+{
+  "$schema": "vscode://schemas/product-icon-theme",
+  "fonts": [
+    {
+      "id": "breakcore-codicon",
+      "src": [{ "path": "./breakcore-codicon.ttf", "format": "truetype" }],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "explorer-view-icon": { "fontCharacter": "\\eb0c", "fontId": "breakcore-codicon" },
+    "search-view-icon": { "fontCharacter": "\\ea6d", "fontId": "breakcore-codicon" },
+    "scm-view-icon": { "fontCharacter": "\\ea68", "fontId": "breakcore-codicon" },
+    "debug-view-icon": { "fontCharacter": "\\eacd", "fontId": "breakcore-codicon" },
+    "extensions-view-icon": { "fontCharacter": "\\eae6", "fontId": "breakcore-codicon" },
+    "settings-view-bar-icon": { "fontCharacter": "\\eb51", "fontId": "breakcore-codicon" },
+    "accounts-view-bar-icon": { "fontCharacter": "\\ea67", "fontId": "breakcore-codicon" },
+    "close": { "fontCharacter": "\\ea76", "fontId": "breakcore-codicon" },
+    "add": { "fontCharacter": "\\ea60", "fontId": "breakcore-codicon" },
+    "remove": { "fontCharacter": "\\eb3b", "fontId": "breakcore-codicon" },
+    "chevron-right": { "fontCharacter": "\\eab6", "fontId": "breakcore-codicon" },
+    "chevron-down": { "fontCharacter": "\\eab4", "fontId": "breakcore-codicon" },
+    "folder": { "fontCharacter": "\\ea83", "fontId": "breakcore-codicon" },
+    "folder-opened": { "fontCharacter": "\\eaf7", "fontId": "breakcore-codicon" },
+    "more": { "fontCharacter": "\\ea7c", "fontId": "breakcore-codicon" },
+    "notifications": { "fontCharacter": "\\eaa2", "fontId": "breakcore-codicon" },
+    "terminal": { "fontCharacter": "\\ea85", "fontId": "breakcore-codicon" }
+  }
+}

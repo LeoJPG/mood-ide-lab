@@ -1,0 +1,16 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Mood: Lavender Focus",
+  "type": "dark",
+  "include": "./breakcore-afterglow-color-theme.json",
+  "colors": {
+    "editor.background": "#1E1B26", "editor.foreground": "#E9E4F0", "sideBar.background": "#24202D", "activityBar.background": "#1B1822",
+    "activityBar.foreground": "#BDA7D4", "activityBar.inactiveForeground": "#746A80", "titleBar.activeBackground": "#1B1822", "statusBar.background": "#2A2533",
+    "panel.background": "#1E1B26", "tab.activeBackground": "#26212F", "tab.inactiveBackground": "#1B1822", "tab.activeBorderTop": "#A98CC7",
+    "button.background": "#80669A", "button.foreground": "#FFFFFF", "input.background": "#19161F", "input.border": "#4B4057",
+    "list.activeSelectionBackground": "#40364C", "list.hoverBackground": "#2D2736", "editorCursor.foreground": "#C9B3DF", "editor.selectionBackground": "#80669A55",
+    "focusBorder": "#9E84B8", "badge.background": "#A8C6B2", "badge.foreground": "#233029", "terminal.background": "#17141C",
+    "editorWidget.background": "#24202DF2", "notifications.background": "#24202DF2"
+  },
+  "semanticTokenColors": { "keyword": "#C2A1DA", "function": "#A9C6DF", "string": "#A9CBAF", "number": "#D8C18F", "type": "#B8AED9", "comment": "#7D7486" }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/collection.schema.json",
+  "id": "breakcore",
+  "label": "Breakcore",
+  "status": "prototype",
+  "inspiration": ["breakcore", "webcore", "y2k", "CRT"],
+  "palette": {
+    "void": "#171126",
+    "surface": "#211735",
+    "surfaceRaised": "#2B1E46",
+    "text": "#F8EDFF",
+    "muted": "#B8A7C8",
+    "pink": "#FF71CE",
+    "cyan": "#01CDFE",
+    "lime": "#B8F739",
+    "violet": "#B967FF",
+    "yellow": "#FFF275",
+    "danger": "#FF5370"
+  },
+  "assets": {
+    "wallpaper": "assets/wallpaper-grid.svg",
+    "texture": "assets/crt-texture.svg",
+    "gutter": "assets/gutter-glitch.svg",
+    "sound": "synth:soft-click"
+  },
+  "features": {
+    "official": ["colorTheme", "fileIcons", "productIcons", "decorations", "webview", "treeView", "terminalProfile"],
+    "experimental": ["crtOverlay", "chromaticAberration", "roundedWorkbench", "microAnimations", "wallpaper"]
+  },
+  "motion": { "intensity": 0.35, "respectsReducedMotion": true },
+  "density": "clean"
+}

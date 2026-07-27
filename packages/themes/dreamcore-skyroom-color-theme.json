@@ -1,0 +1,16 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Mood: Dreamcore Skyroom",
+  "type": "dark",
+  "include": "./breakcore-afterglow-color-theme.json",
+  "colors": {
+    "editor.background": "#18253D", "editor.foreground": "#EAF3FF", "sideBar.background": "#202F4A", "activityBar.background": "#192B49",
+    "activityBar.foreground": "#BBD9FF", "activityBar.inactiveForeground": "#7189A8", "titleBar.activeBackground": "#172842", "statusBar.background": "#506B92",
+    "panel.background": "#1C2A43", "tab.activeBackground": "#263954", "tab.inactiveBackground": "#192A44", "tab.activeBorderTop": "#E3C9FF",
+    "button.background": "#8F8CD8", "button.foreground": "#FFFFFF", "input.background": "#152238", "input.border": "#809EC7",
+    "list.activeSelectionBackground": "#536B8F", "list.hoverBackground": "#2B405E", "editorCursor.foreground": "#FFD9EE", "editor.selectionBackground": "#99BFEA55",
+    "focusBorder": "#C7B6F2", "badge.background": "#D8E8FF", "badge.foreground": "#334965", "terminal.background": "#111E33",
+    "editorWidget.background": "#263954EE", "notifications.background": "#263954EE"
+  },
+  "semanticTokenColors": { "keyword": "#D5B8F5", "function": "#9DCEFF", "string": "#BCE5D0", "number": "#FFE2A8", "type": "#B9C7FF" }
+}

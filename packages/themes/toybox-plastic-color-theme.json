@@ -1,0 +1,16 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Mood: Toybox Plastic",
+  "type": "dark",
+  "include": "./breakcore-afterglow-color-theme.json",
+  "colors": {
+    "editor.background": "#172A46", "editor.foreground": "#FFF8DE", "sideBar.background": "#20385B", "activityBar.background": "#F04F78",
+    "activityBar.foreground": "#FFFFFF", "activityBar.inactiveForeground": "#FFD9E3", "titleBar.activeBackground": "#173A63", "statusBar.background": "#F5B82E",
+    "statusBar.foreground": "#172A46", "panel.background": "#172A46", "tab.activeBackground": "#2D4D78", "tab.inactiveBackground": "#193252",
+    "tab.activeBorderTop": "#57D6FF", "button.background": "#F04F78", "button.foreground": "#FFFFFF", "button.hoverBackground": "#FF7194",
+    "input.background": "#10223B", "input.border": "#57D6FF", "list.activeSelectionBackground": "#4B76A8", "list.hoverBackground": "#2C527D",
+    "editorCursor.foreground": "#F5B82E", "editor.selectionBackground": "#57D6FF55", "focusBorder": "#F5B82E", "badge.background": "#59E391",
+    "badge.foreground": "#12304A", "terminal.background": "#10223B", "editorWidget.background": "#20385B", "notifications.background": "#20385B"
+  },
+  "semanticTokenColors": { "keyword": "#FF7194", "function": "#57D6FF", "string": "#7EF0A7", "number": "#FFD65C", "type": "#B89CFF" }
+}

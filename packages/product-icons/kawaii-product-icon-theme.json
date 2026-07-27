@@ -1,0 +1,82 @@
+{
+  "$schema": "vscode://schemas/product-icon-theme",
+  "fonts": [
+    {
+      "id": "mood-codicon",
+      "src": [
+        {
+          "path": "./breakcore-codicon.ttf",
+          "format": "truetype"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "close": {
+      "fontCharacter": "\\ea76",
+      "fontId": "mood-codicon"
+    },
+    "add": {
+      "fontCharacter": "\\ea60",
+      "fontId": "mood-codicon"
+    },
+    "chevron-right": {
+      "fontCharacter": "\\eab6",
+      "fontId": "mood-codicon"
+    },
+    "chevron-down": {
+      "fontCharacter": "\\eab4",
+      "fontId": "mood-codicon"
+    },
+    "folder": {
+      "fontCharacter": "\\ea83",
+      "fontId": "mood-codicon"
+    },
+    "folder-opened": {
+      "fontCharacter": "\\eaf7",
+      "fontId": "mood-codicon"
+    },
+    "more": {
+      "fontCharacter": "\\ea7c",
+      "fontId": "mood-codicon"
+    },
+    "notifications": {
+      "fontCharacter": "\\eaa2",
+      "fontId": "mood-codicon"
+    },
+    "terminal": {
+      "fontCharacter": "\\ea85",
+      "fontId": "mood-codicon"
+    },
+    "explorer-view-icon": {
+      "fontCharacter": "\\eb05",
+      "fontId": "mood-codicon"
+    },
+    "search-view-icon": {
+      "fontCharacter": "\\ec10",
+      "fontId": "mood-codicon"
+    },
+    "scm-view-icon": {
+      "fontCharacter": "\\eb05",
+      "fontId": "mood-codicon"
+    },
+    "debug-view-icon": {
+      "fontCharacter": "\\eb54",
+      "fontId": "mood-codicon"
+    },
+    "extensions-view-icon": {
+      "fontCharacter": "\\eb59",
+      "fontId": "mood-codicon"
+    },
+    "settings-view-bar-icon": {
+      "fontCharacter": "\\eb51",
+      "fontId": "mood-codicon"
+    },
+    "accounts-view-bar-icon": {
+      "fontCharacter": "\\eb05",
+      "fontId": "mood-codicon"
+    }
+  }
+}

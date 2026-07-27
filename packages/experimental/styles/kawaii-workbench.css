@@ -1,0 +1,289 @@
+.monaco-workbench{--mood-sticker-hit-width:300px;--mood-sticker-hit-height:62px;--mood-sticker-hit-right:10px;--mood-sticker-hit-bottom:17px}
+.monaco-workbench:before,.monaco-workbench:after{transition:opacity 180ms ease!important}
+.monaco-workbench.mood-sticker-peek:before,.monaco-workbench.mood-sticker-peek:after{opacity:.05!important}
+
+:root {
+  --kw-pink: #c94f83;
+  --kw-pink-soft: #f2b4cb;
+  --kw-cream: #f2e7e3;
+  --kw-mint: #9ccdb9;
+  --kw-ink: #513a49;
+  --kw-line: #dda8bb;
+}
+
+/* Opaque by design: old workbench wallpapers must never compete with code. */
+.monaco-workbench {
+  --vscode-editor-background: #f2e7e3 !important;
+  --vscode-sideBar-background: #ebdce2 !important;
+  color: var(--kw-ink) !important;
+  background:
+    radial-gradient(circle at 15px 15px, #a8467117 1.5px, transparent 2px) 0 0 / 30px 30px,
+    linear-gradient(135deg, #eadbe0, #e5d6d2 58%, #dce9e2) !important;
+}
+
+/* Decorative surfaces stay in the chrome, not over text. */
+.monaco-workbench::before {
+  content: "♡  KAWAII RIBBON  ·  gentle mode  ♡";
+  position: fixed;
+  right: 24px;
+  bottom: 31px;
+  z-index: 10000;
+  pointer-events: none;
+  padding: 8px 16px 8px 38px;
+  color: #63354c;
+  background: #f4e9e5;
+  border: 1px solid #c94f83;
+  border-radius: 999px;
+  box-shadow: 0 7px 24px #8e506535, 0 0 0 4px #eadbd6cc;
+  font: 750 10px/1.2 "Segoe UI", sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.monaco-workbench::after {
+  content: "";
+  position: fixed;
+  right: 280px;
+  bottom: 36px;
+  z-index: 10001;
+  pointer-events: none;
+  width: 26px;
+  height: 17px;
+  background:
+    linear-gradient(145deg, #df7da4 49%, transparent 51%) left / 50% 100% no-repeat,
+    linear-gradient(215deg, #df7da4 49%, transparent 51%) right / 50% 100% no-repeat;
+  filter: drop-shadow(0 2px 0 #a83c6d);
+  transform-origin: center;
+}
+
+/* Kill transparency and any stale Doki image on every work surface. */
+.monaco-workbench .part.editor,
+.monaco-workbench .part.editor > .content,
+.monaco-workbench .editor-group-container,
+.monaco-workbench .editor-group-container > .editor-container,
+.monaco-workbench .editor-instance,
+.monaco-workbench .monaco-editor,
+.monaco-workbench .monaco-editor .overflow-guard,
+.monaco-workbench .monaco-editor-background,
+.monaco-workbench .monaco-editor .margin,
+.monaco-workbench .monaco-editor .minimap,
+.monaco-workbench .monaco-editor .minimap-shadow-visible {
+  background-color: #f2e7e3 !important;
+  background-image: none !important;
+}
+
+.monaco-workbench .part.sidebar,
+.monaco-workbench .part.sidebar > .content,
+.monaco-workbench .part.auxiliarybar,
+.monaco-workbench .part.auxiliarybar > .content {
+  background-color: #ebdce2 !important;
+  background-image: none !important;
+}
+
+.monaco-workbench .part.panel,
+.monaco-workbench .part.panel > .content,
+.monaco-workbench .terminal-outer-container,
+.monaco-workbench .xterm,
+.monaco-workbench .xterm-viewport,
+.monaco-workbench .xterm-screen {
+  background-color: #eee2de !important;
+  background-image: none !important;
+}
+
+/* Neutralize the exact selectors used by Doki's persistent wallpaper patch. */
+html body .monaco-workbench.monaco-workbench [id="workbench.parts.editor"] .split-view-view .editor-container .editor-instance > .monaco-editor .overflow-guard > .monaco-scrollable-element::before {
+  background: none !important;
+  background-image: none !important;
+}
+
+html body .monaco-workbench.monaco-workbench [id="workbench.parts.editor"] .split-view-view .editor-container .editor-instance > .monaco-editor .overflow-guard > .monaco-scrollable-element > .monaco-editor-background {
+  background: #f2e7e3 !important;
+  background-image: none !important;
+}
+
+.monaco-workbench [id="workbench.parts.editor"] .monaco-scrollable-element::before,
+.monaco-workbench .overflow-guard,
+.monaco-workbench .tab,
+.monaco-workbench .tabs-container,
+.monaco-workbench .monaco-pane-view,
+.monaco-workbench .composite.title,
+.monaco-workbench .editor-container,
+.monaco-workbench .content,
+.monaco-workbench .terminal .xterm,
+.monaco-workbench .xterm .xterm-screen canvas,
+.monaco-workbench .monaco-select-box,
+.monaco-workbench .pane-header,
+.monaco-workbench .minimap-decorations-layer,
+.monaco-workbench .xterm-cursor-layer,
+.monaco-workbench .monaco-breadcrumbs,
+.monaco-workbench .decorationsOverviewRuler,
+.monaco-workbench .editor-actions {
+  background-image: none !important;
+  background-attachment: initial !important;
+}
+
+html body > .monaco-workbench > .monaco-grid-view > .monaco-grid-branch-node > .monaco-split-view2 > .split-view-container::after,
+html body > .monaco-workbench > .monaco-grid-view > .monaco-grid-branch-node > .monaco-split-view2 > .monaco-scrollable-element > .split-view-container::after {
+  content: none !important;
+  display: none !important;
+  background-image: none !important;
+}
+
+.monaco-workbench .part.titlebar {
+  background: linear-gradient(90deg, #e9ced8, #ede1dc 52%, #d5e5dd) !important;
+  border-bottom: 1px solid #cf7598 !important;
+}
+
+.monaco-workbench .part.statusbar {
+  background: linear-gradient(90deg, #dc97b1, #eab0c5 61%, #90bda9) !important;
+  color: #4e3040 !important;
+  border-top: 1px solid #d584a4 !important;
+}
+
+.monaco-workbench .part.activitybar {
+  background: linear-gradient(180deg, #e8afc3, #df9fb9 58%, #d9b8c6) !important;
+  border-right: 1px solid #d584a4 !important;
+}
+
+.monaco-workbench .part.sidebar,
+.monaco-workbench .part.auxiliarybar,
+.monaco-workbench .part.panel,
+.monaco-workbench .editor-group-container {
+  margin: 6px !important;
+  border: 1px solid var(--kw-line) !important;
+  border-radius: 15px !important;
+  box-shadow: 0 8px 22px #8e50651c !important;
+  overflow: hidden !important;
+}
+
+/* Explicitly repaint VS Code's dark inherited tab chrome. */
+.monaco-workbench .editor-group-container > .title,
+.monaco-workbench .editor-group-container .title.tabs,
+.monaco-workbench .tabs-and-actions-container,
+.monaco-workbench .tabs-container,
+.monaco-workbench .editor-actions {
+  background: #e6d0d8 !important;
+  background-image: none !important;
+}
+
+.monaco-workbench .tabs-container > .tab {
+  margin: 5px 2px 0 !important;
+  border: 1px solid #dfb2c2 !important;
+  border-bottom: 0 !important;
+  border-radius: 13px 13px 0 0 !important;
+  box-shadow: none !important;
+}
+
+.monaco-workbench .tabs-container > .tab.active {
+  background: #f2e7e3 !important;
+  border-color: #c97999 !important;
+}
+
+.monaco-workbench .tabs-container > .tab.active::before {
+  content: "♡";
+  color: var(--kw-pink);
+  margin-right: 6px;
+  font-weight: 800;
+}
+
+.monaco-workbench .tabs-container > .tab:not(.active):hover {
+  background: #eedbe2 !important;
+}
+
+.monaco-workbench .pane-header {
+  background: linear-gradient(90deg, #f7dce6, #fff7f1) !important;
+  border-top: 1px solid #e4b8c8 !important;
+  border-bottom: 1px solid #e4b8c8 !important;
+}
+
+.monaco-workbench .pane-header::after {
+  content: "✿";
+  margin-left: auto;
+  padding-right: 9px;
+  color: var(--kw-pink);
+  opacity: 0.82;
+}
+
+.monaco-workbench .composite.title h2::before {
+  content: "♡";
+  margin-right: 7px;
+  color: var(--kw-pink);
+}
+
+.monaco-workbench .monaco-button {
+  border: 1px solid #a93a6a !important;
+  border-radius: 999px !important;
+  box-shadow: 0 4px 11px #a3487035 !important;
+  font-weight: 700 !important;
+}
+
+.monaco-workbench .quick-input-widget,
+.monaco-workbench .notifications-toasts .notification-toast,
+.monaco-workbench .context-view.monaco-menu-container,
+.monaco-workbench .suggest-widget,
+.monaco-workbench .monaco-hover {
+  background-color: #f6ece8 !important;
+  background-image: none !important;
+  border: 1px solid #cf8faa !important;
+  border-radius: 16px !important;
+  box-shadow: 0 16px 46px #8e506535 !important;
+  overflow: hidden !important;
+}
+
+.monaco-workbench input,
+.monaco-workbench .monaco-inputbox {
+  border-radius: 999px !important;
+}
+
+.monaco-workbench .monaco-scrollable-element > .scrollbar > .slider {
+  border-radius: 999px !important;
+}
+
+.monaco-workbench .activitybar .action-item.checked .action-label {
+  background: #fff8f3c9 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 0 1px #b947765c, 0 4px 10px #8e506525 !important;
+}
+
+.monaco-workbench .activitybar .action-item.checked::after {
+  content: "•";
+  position: absolute;
+  right: 4px;
+  top: 3px;
+  color: #a8376c;
+  font-size: 18px;
+}
+
+.monaco-workbench .statusbar-item {
+  border-radius: 999px !important;
+  margin: 2px 1px !important;
+}
+
+.monaco-workbench .editor-group-container::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  z-index: 30;
+  pointer-events: none;
+  background: linear-gradient(90deg, #c94f83, #f0b0c9 45%, #9ccdb9 78%, #fff0aa);
+  opacity: 0.86;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .monaco-workbench .quick-input-widget,
+  .monaco-workbench .notification-toast {
+    animation: kw-in 180ms ease-out;
+  }
+
+  .monaco-workbench::after {
+    animation: kw-bow 2.8s ease-in-out infinite;
+  }
+
+  @keyframes kw-in {
+    from { opacity: 0; transform: translateY(-5px) scale(0.98); }
+  }
+
+  @keyframes kw-bow {
+    50% { transform: translateY(-2px) rotate(2deg); }
+  }
+}

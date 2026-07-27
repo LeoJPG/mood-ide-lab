@@ -1,0 +1,260 @@
+{
+  "name": "mood-ide-lab",
+  "displayName": "Mood IDE Lab — Visual Overhaul",
+  "description": "An open-source laboratory for transforming VS Code through coordinated themes, companion UI, and opt-in experimental workbench styling.",
+  "version": "0.3.3",
+  "publisher": "mood-ide-lab",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  },
+  "categories": ["Themes", "Other"],
+  "keywords": ["theme", "breakcore", "kawaii", "icons", "workbench", "visual-overhaul"],
+  "main": "./packages/companion-extension/src/extension.js",
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:moodLab.collections",
+    "onView:moodLab.dashboard",
+    "onCommand:moodLab.activateBreakcore",
+    "onCommand:moodLab.openDashboard",
+    "onCommand:moodLab.enableVisualOverhaul",
+    "onTerminalProfile:moodLab.breakcoreTerminal"
+  ],
+  "icon": "assets/marketplace-icon.png",
+  "galleryBanner": {
+    "color": "#171126",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mood: Breakcore Afterglow",
+        "uiTheme": "vs-dark",
+        "path": "./packages/themes/breakcore-afterglow-color-theme.json"
+      },
+      {
+        "label": "Mood: Toybox Plastic",
+        "uiTheme": "vs-dark",
+        "path": "./packages/themes/toybox-plastic-color-theme.json"
+      },
+      {
+        "label": "Mood: Kawaii Ribbon",
+        "uiTheme": "vs",
+        "path": "./packages/themes/kawaii-ribbon-color-theme.json"
+      },
+      {
+        "label": "Mood: Dreamcore Skyroom",
+        "uiTheme": "vs-dark",
+        "path": "./packages/themes/dreamcore-skyroom-color-theme.json"
+      },
+      {
+        "label": "Mood: Lavender Focus",
+        "uiTheme": "vs-dark",
+        "path": "./packages/themes/lavender-focus-color-theme.json"
+      },
+      {
+        "label": "Mood: 2000s Web Gloss",
+        "uiTheme": "vs",
+        "path": "./packages/themes/2000s-web-gloss-color-theme.json"
+      },
+      {
+        "label": "Mood: Pocket Console",
+        "uiTheme": "vs-dark",
+        "path": "./packages/themes/pocket-console-color-theme.json"
+      }
+    ],
+    "grammars": [
+      {
+        "scopeName": "mood.todo.injection",
+        "path": "./packages/themes/syntaxes/mood-todo.injection.json",
+        "injectTo": ["source.js", "source.js.jsx", "source.ts", "source.tsx", "source.python", "text.html.markdown"]
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "mood-breakcore-files",
+        "label": "Mood: Breakcore Pixel Files",
+        "path": "./packages/icon-themes/breakcore-file-icon-theme.json"
+      },
+      {
+        "id": "mood-toybox-files",
+        "label": "Mood: Toybox Files",
+        "path": "./packages/icon-themes/toybox-file-icon-theme.json"
+      },
+      {
+        "id": "mood-kawaii-files",
+        "label": "Mood: Kawaii Ribbon Files",
+        "path": "./packages/icon-themes/kawaii-file-icon-theme.json"
+      },
+      {
+        "id": "mood-dreamcore-files",
+        "label": "Mood: Dreamcore Files",
+        "path": "./packages/icon-themes/dreamcore-file-icon-theme.json"
+      },
+      {
+        "id": "mood-lavender-files",
+        "label": "Mood: Lavender Files",
+        "path": "./packages/icon-themes/lavender-file-icon-theme.json"
+      },
+      {
+        "id": "mood-2000s-web-files",
+        "label": "Mood: 2000s Web Files",
+        "path": "./packages/icon-themes/2000s-web-file-icon-theme.json"
+      },
+      {
+        "id": "mood-pocket-console-files",
+        "label": "Mood: Pocket Console Files",
+        "path": "./packages/icon-themes/pocket-console-file-icon-theme.json"
+      }
+    ],
+    "productIconThemes": [
+      {
+        "id": "mood-breakcore-product",
+        "label": "Mood: Breakcore Product Icons",
+        "path": "./packages/product-icons/breakcore-product-icon-theme.json"
+      },
+      {
+        "id": "mood-toybox-product",
+        "label": "Mood: Toybox Product Icons",
+        "path": "./packages/product-icons/toybox-product-icon-theme.json"
+      },
+      {
+        "id": "mood-kawaii-product",
+        "label": "Mood: Kawaii Ribbon Product Icons",
+        "path": "./packages/product-icons/kawaii-product-icon-theme.json"
+      },
+      {
+        "id": "mood-dreamcore-product",
+        "label": "Mood: Dreamcore Product Icons",
+        "path": "./packages/product-icons/dreamcore-product-icon-theme.json"
+      },
+      {
+        "id": "mood-lavender-product",
+        "label": "Mood: Lavender Product Icons",
+        "path": "./packages/product-icons/lavender-product-icon-theme.json"
+      },
+      {
+        "id": "mood-2000s-web-product",
+        "label": "Mood: 2000s Web Product Icons",
+        "path": "./packages/product-icons/2000s-web-product-icon-theme.json"
+      },
+      {
+        "id": "mood-pocket-console-product",
+        "label": "Mood: Pocket Console Product Icons",
+        "path": "./packages/product-icons/pocket-console-product-icon-theme.json"
+      }
+    ],
+    "colors": [
+      {
+        "id": "moodLab.accent",
+        "description": "Primary accent used by Mood IDE Lab decorations.",
+        "defaults": { "dark": "#FF71CE", "light": "#C51B78", "highContrast": "#FFFFFF" }
+      },
+      {
+        "id": "moodLab.glitch",
+        "description": "Secondary chromatic glitch accent.",
+        "defaults": { "dark": "#01CDFE", "light": "#006F8C", "highContrast": "#00FFFF" }
+      }
+    ],
+    "commands": [
+      { "command": "moodLab.activateBreakcore", "title": "Mood Lab: Activate Breakcore Prototype", "icon": "$(sparkle)" },
+      { "command": "moodLab.openDashboard", "title": "Mood Lab: Open Visual Dashboard", "icon": "$(layout)" },
+      { "command": "moodLab.toggleDecorations", "title": "Mood Lab: Toggle Editor Decorations", "icon": "$(symbol-color)" },
+      { "command": "moodLab.showCollectionPicker", "title": "Mood Lab: Choose Collection", "icon": "$(paintcan)" },
+      { "command": "moodLab.copyExperimentalCssUri", "title": "Mood Lab: Copy Experimental CSS URI", "icon": "$(beaker)" },
+      { "command": "moodLab.enableVisualOverhaul", "title": "Mood Lab: Enable Full Visual Overhaul", "icon": "$(rocket)" },
+      { "command": "moodLab.disableVisualOverhaul", "title": "Mood Lab: Remove Mood Overhaul Configuration", "icon": "$(discard)" },
+      { "command": "moodLab.openExperimentalGuide", "title": "Mood Lab: Open Experimental Guide", "icon": "$(warning)" }
+    ],
+    "menus": {
+      "commandPalette": [
+        { "command": "moodLab.copyExperimentalCssUri", "when": "isDesktop" },
+        { "command": "moodLab.enableVisualOverhaul", "when": "isDesktop" },
+        { "command": "moodLab.disableVisualOverhaul", "when": "isDesktop" }
+      ],
+      "editor/title": [
+        { "command": "moodLab.toggleDecorations", "group": "navigation@50", "when": "editorTextFocus" }
+      ],
+      "editor/context": [
+        { "command": "moodLab.openDashboard", "group": "moodLab@1" }
+      ],
+      "view/title": [
+        { "command": "moodLab.showCollectionPicker", "when": "view == moodLab.collections", "group": "navigation" }
+      ]
+    },
+    "keybindings": [
+      { "command": "moodLab.openDashboard", "key": "ctrl+alt+m", "mac": "cmd+alt+m" }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "moodLab",
+          "title": "Mood Lab",
+          "icon": "assets/icons/activity-mood.svg"
+        }
+      ]
+    },
+    "views": {
+      "moodLab": [
+        { "id": "moodLab.collections", "name": "Collections" },
+        { "id": "moodLab.dashboard", "name": "Visual Dashboard", "type": "webview" }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "moodLab.collections",
+        "contents": "No collections are visible.\n[Activate Breakcore](command:moodLab.activateBreakcore)"
+      }
+    ],
+    "configuration": {
+      "title": "Mood IDE Lab",
+      "properties": {
+        "moodLab.collection": {
+          "type": "string",
+          "enum": ["breakcore", "toybox", "kawaii", "dreamcore", "lavender", "2000s-web", "nintendo-ds"],
+          "default": "breakcore",
+          "description": "Active visual collection. Each collection coordinates its supported theme and optional experimental overhaul."
+        },
+        "moodLab.decorations.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable lightweight editor, gutter, overview-ruler, CodeLens, and inlay-hint experiments."
+        },
+        "moodLab.decorations.maxVisibleLines": {
+          "type": "integer",
+          "default": 1500,
+          "minimum": 100,
+          "maximum": 10000,
+          "description": "Do not scan visible editors larger than this many lines for decorative markers."
+        },
+        "moodLab.motion.reduced": {
+          "type": "boolean",
+          "default": false,
+          "description": "Reduce motion inside Mood Lab webviews. Workbench experimental CSS also honors prefers-reduced-motion."
+        }
+      }
+    },
+    "terminal": {
+      "profiles": [
+        { "id": "moodLab.breakcoreTerminal", "title": "Mood Breakcore Console", "icon": "sparkle" }
+      ]
+    }
+  },
+  "scripts": {
+    "check": "node scripts/validate.js",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.96.0",
+    "@vscode/vsce": "^3.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LeoJPG/mood-ide-lab"
+  }
+}

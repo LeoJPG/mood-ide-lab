@@ -1,0 +1,6 @@
+.git/**
+.vscode/**
+docs/research-notes/**
+scripts/**
+**/*.map
+node_modules/**

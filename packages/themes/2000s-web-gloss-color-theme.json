@@ -1,0 +1,17 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Mood: 2000s Web Gloss",
+  "type": "light",
+  "include": "./breakcore-afterglow-color-theme.json",
+  "colors": {
+    "foreground": "#1D3152", "editor.background": "#F5FAFF", "editor.foreground": "#1D3152", "sideBar.background": "#E9F3FF", "activityBar.background": "#2B72C4",
+    "activityBar.foreground": "#FFFFFF", "activityBar.inactiveForeground": "#BFD9F5", "titleBar.activeBackground": "#1F5FAF", "titleBar.activeForeground": "#FFFFFF",
+    "statusBar.background": "#DDEEFF", "statusBar.foreground": "#173A68", "panel.background": "#F5FAFF", "tab.activeBackground": "#FFFFFF",
+    "tab.inactiveBackground": "#CFE4FA", "tab.activeForeground": "#173A68", "tab.inactiveForeground": "#4B6785", "tab.activeBorderTop": "#F3A51B",
+    "button.background": "#2D78C8", "button.foreground": "#FFFFFF", "button.hoverBackground": "#1F65B3", "input.background": "#FFFFFF",
+    "input.border": "#7EA9D6", "list.activeSelectionBackground": "#B8D8F7", "list.hoverBackground": "#DCEEFF", "editorCursor.foreground": "#E56B16",
+    "editor.selectionBackground": "#75B8F466", "focusBorder": "#E89A18", "badge.background": "#F5C242", "badge.foreground": "#233A58",
+    "terminal.background": "#102C4C", "terminal.foreground": "#F1F7FF", "editorWidget.background": "#F7FBFF", "notifications.background": "#F7FBFF"
+  },
+  "semanticTokenColors": { "keyword": "#7A2FA0", "function": "#0A62AA", "string": "#267547", "number": "#B05200", "type": "#375CB3", "comment": "#6A7B8C" }
+}

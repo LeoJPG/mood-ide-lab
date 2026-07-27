@@ -1,0 +1,53 @@
+{
+  "$schema": "vscode://schemas/icon-theme",
+  "hidesExplorerArrows": false,
+  "showLanguageModeIcons": true,
+  "iconDefinitions": {
+    "file": { "iconPath": "../../assets/file-icons/file.svg" },
+    "folder": { "iconPath": "../../assets/file-icons/folder.svg" },
+    "folder-open": { "iconPath": "../../assets/file-icons/folder-open.svg" },
+    "code": { "iconPath": "../../assets/file-icons/code.svg" },
+    "json": { "iconPath": "../../assets/file-icons/json.svg" },
+    "markdown": { "iconPath": "../../assets/file-icons/markdown.svg" },
+    "image": { "iconPath": "../../assets/file-icons/image.svg" },
+    "config": { "iconPath": "../../assets/file-icons/config.svg" },
+    "git": { "iconPath": "../../assets/file-icons/git.svg" }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder-open",
+  "rootFolder": "folder",
+  "rootFolderExpanded": "folder-open",
+  "folderNames": {
+    ".git": "git",
+    ".vscode": "config",
+    "src": "code",
+    "assets": "image",
+    "docs": "markdown"
+  },
+  "folderNamesExpanded": {
+    ".git": "git",
+    ".vscode": "config",
+    "src": "code",
+    "assets": "image",
+    "docs": "markdown"
+  },
+  "fileExtensions": {
+    "js": "code", "jsx": "code", "ts": "code", "tsx": "code", "py": "code", "rs": "code", "go": "code", "html": "code", "css": "code", "scss": "code",
+    "json": "json", "jsonc": "json",
+    "md": "markdown", "mdx": "markdown",
+    "png": "image", "jpg": "image", "jpeg": "image", "gif": "image", "svg": "image", "webp": "image",
+    "yaml": "config", "yml": "config", "toml": "config", "ini": "config"
+  },
+  "fileNames": {
+    "package.json": "json",
+    "tsconfig.json": "config",
+    ".gitignore": "git",
+    "README.md": "markdown",
+    "LICENSE": "markdown"
+  },
+  "languageIds": {
+    "javascript": "code", "typescript": "code", "python": "code", "rust": "code", "go": "code",
+    "json": "json", "jsonc": "json", "markdown": "markdown"
+  }
+}

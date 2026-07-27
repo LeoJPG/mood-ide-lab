@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mood-ide.dev/schemas/collection.schema.json",
+  "title": "Mood IDE collection",
+  "type": "object",
+  "required": ["id", "label", "status", "palette", "assets", "features"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "label": { "type": "string" },
+    "status": { "enum": ["concept", "prototype", "stable"] },
+    "inspiration": { "type": "array", "items": { "type": "string" } },
+    "palette": { "type": "object", "additionalProperties": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6,8}$" } },
+    "assets": { "type": "object", "additionalProperties": { "type": "string" } },
+    "features": {
+      "type": "object",
+      "required": ["official", "experimental"],
+      "properties": {
+        "official": { "type": "array", "items": { "type": "string" } },
+        "experimental": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "motion": { "type": "object" },
+    "density": { "enum": ["minimal", "clean", "expressive", "maximal"] }
+  }
+}
